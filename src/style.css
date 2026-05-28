@@ -1,0 +1,45 @@
+body {
+    font-family: sans-serif;
+    background: #eee;
+}
+
+/* 横並び */
+.container {
+    display: flex;
+    width: 90%;
+    margin: 30px auto;
+    gap: 20px;
+}
+
+/* 左フォーム */
+.form-area {
+    flex: 1;
+    background: white;
+    padding: 20px;
+}
+
+/* 右プレビュー */
+.preview-area {
+    flex: 1;
+    background: white;
+    padding: 20px;
+}
+
+/* 入力間隔 */
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+}
+
+/* ボタン */
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100px;
+}
