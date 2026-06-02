@@ -4,23 +4,25 @@ body {
 }
 
 /* 横並び */
-.container {
-    display: flex;
-    width: 90%;
-    margin: 30px auto;
-    gap: 20px;
+.container{
+    width:500px;
+    margin:30px auto;
 }
 
 /* 左フォーム */
-.form-area {
-    flex: 1;
-    background: white;
-    padding: 20px;
+.form-area h1{
+    background:#87ceeb;
+    padding:10px;
+    margin-top:0;
+}
+
+form{
+    background:white;
+    padding:20px;
 }
 
 /* 右プレビュー */
 .preview-area {
-    flex: 1;
     background: white;
     padding: 20px;
 }

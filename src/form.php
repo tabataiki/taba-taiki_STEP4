@@ -19,42 +19,49 @@
 
             <div class="form-group">
                 <p>名前</p>
-                <input type="text" name="name">
+                <input
+                    type="text"
+                    id="name"
+                    name="name">
             </div>
 
             <div class="form-group">
                 <p>年齢</p>
-                <input type="text" name="age">
+                <input type="text" id="age" name="age">
             </div>
 
             <div class="form-group">
                 <p>電話番号</p>
-                <input type="text" name="phone">
+                <input type="text" id="phone" name="phone">
             </div>
 
             <div class="form-group">
                 <p>メール</p>
-                <input type="text" name="email">
+                <input type="email" id="email" name="email">
+
             </div>
 
             <div class="form-group">
                 <p>住所</p>
-                <input type="text" name="address">
+                <input type="text" id="address" name="address">
             </div>
 
             <!-- 質問 -->
             <div class="form-group">
                 <p>質問</p>
-                <input type="text" name="question">
-            </div>
+                <input
+                   type="text"
+                   id="question"
+                   name="question">
+            </div>       
 
             <!-- 性別 -->
             <div class="form-group">
                 <p>性別</p>
 
-                <select name="gender">
-                    <option value="男性">男性</option>
-                    <option value="女性">女性</option>
+                <select id="gender" name="gender">
+                   <option value="男性">男性</option>
+                   <option value="女性">女性</option>
                 </select>
             </div>
 
